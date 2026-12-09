@@ -1,6 +1,6 @@
 # Password Entropy & Breach Auditor
 
-A command-line security utility that evaluates credential strength using mathematical Shannon Entropy and verifies breach status via a privacy-preserving k-Anonymity model.
+A Python command-line tool that quantifies password resilience using Shannon Entropy and verifies breach exposure through the HaveIBeenPwned API using a privacy-preserving k-Anonymity model. Built with secure coding practices, including masked input handling and local-only hash comparison, ensuring credentials never transmit in plaintext.
 
 ## 📸 Proof of Concept
 ![Terminal Execution Demo](assets/demo.png)
